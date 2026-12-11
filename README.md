@@ -41,6 +41,7 @@ _Organize papers chronologically (newest first) with links to code if available.
 
 | Paper | Release Date | Github |
 | --- | --- | --- |
+| [Programmatic Multimodal Memory: Learning to Read Long Videos with Code](https://arxiv.org/pdf/2611.41408) | 2026-11 | [Shadow-Weave/PMM](https://github.com/Shadow-Weave/PMM) ![GitHub Repo stars](https://img.shields.io/github/stars/Shadow-Weave/PMM?style=social) |
 | [LongVT: Incentivizing “Thinking with Long Videos” via Native Tool Calling](https://arxiv.org/pdf/2511.20785) | 2025-11 | [EvolvingLMMs-Lab/LongVT](https://github.com/EvolvingLMMs-Lab/LongVT) ![GitHub Repo stars](https://img.shields.io/github/stars/EvolvingLMMs-Lab/LongVT?style=social) |
 | [VideoChat-M1: Collaborative Policy Planning for Video Understanding via Multi-Agent Reinforcement Learning](https://arxiv.org/pdf/2511.19524) | 2025-11 |  |
 | [VIDEO-THINKER: SPARKING “THINKING WITH VIDEOS” VIA REINFORCEMENT LEARNING](https://arxiv.org/pdf/2510.23473) | 2025-10 | [shijian2001/Video-Thinker](https://github.com/shijian2001/Video-Thinker) ![GitHub Repo stars](https://img.shields.io/github/stars/shijian2001/Video-Thinker?style=social) |
